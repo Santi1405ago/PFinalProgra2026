@@ -1,0 +1,276 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html, body{
+  min-height: 100%;
+}
+body{
+  font-family:'times new roman', serif;
+  background:linear-gradient(135deg, rgba(208, 239, 234, 0.8) 0%, rgba(133, 196, 201, 0.76) 28%, rgba(103, 171, 182, 0.7) 57%, rgba(39, 88, 120, 0.8) 100%), url("Imagenes/tecleando.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #1d2b3a;
+  padding-bottom:90px;
+}
+header{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: min(1250px, 94%);
+  margin: 26px auto 0;
+}
+.titulo{
+  flex: 1;
+  min-height: 120px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(39, 88, 120, 0.12);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 22px;
+  box-shadow: 0 14px 28px rgba(16, 40, 60, 0.10);
+}
+.titulo h1{
+  text-align: center;
+  font-size: clamp(24px, 2.5vw, 44px);
+  font-weight: 800;
+  color: #214c68;
+  line-height: 1.15;
+}
+.logo{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo img{
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid rgba(255,255,255,0.8);
+  background: rgba(255,255,255,0.22);
+  box-shadow: 0 12px 24px rgba(16, 40, 60, 0.14);
+}
+.logo img:hover{
+	transform:scale(1.05);
+	box-shadow:0 12px 25px rgba(0,0,0,0.18);
+}
+.eslogan{
+	width:210px;
+	min-height:80px;
+	background:rgba(255,255,255,0.9);
+	border:1px solid rgba(39,88,120,0.12);
+	border-radius:18px;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	padding:10px 14px;
+	box-shadow:0 10px 24px rgba(16,40,60,0.08);
+	transition:0.3s;
+}
+.eslogan:hover{
+	background:linear-gradient(135deg,#275878,#67abb6);
+	box-shadow:0 10px 24px rgba(16,40,60,0.15);
+  transform: scale(1.15);
+}
+.eslogan h2{
+	font-size:21px;
+	font-weight:700;
+	color:#1b465d;
+	text-align:center;
+	transition:0.3s;
+}
+.eslogan:hover h2{
+	color:white;
+}
+main{
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+  width: min(1250px, 94%);
+  margin: 30px auto 0;
+}
+.contenido-principal{
+  width: 68%;
+}
+.tarjeta-grande,.tarjeta{
+  width: 100%;
+  padding: 0;
+  border: 1px solid rgba(39, 88, 120, 0.12);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 16px 30px rgba(16, 40, 60, 0.10);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.tarjeta:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 22px 38px rgba(16, 40, 60, 0.16);
+  transform:scale(0.95);
+}
+.tarjeta-grande:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 22px 38px rgba(16, 40, 60, 0.16);
+  transform:scale(0.98);
+}
+.tarjeta-grande{
+  height: 640px;
+  display: flex;
+  flex-direction: column;
+}
+.tarjeta-grande img{
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+}
+.tarjeta-grande h1{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  text-align: center;
+  font-size: clamp(22px, 1.8vw, 28px);
+  font-weight: 700;
+  color: #1d2b3a;
+  background: rgba(255,255,255,0.92);
+}
+.contenido-secundario{
+  width: 32%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.tarjeta{
+  height: calc((640px - 40px) / 3);
+  display: flex;
+  flex-direction: column;
+}
+.tarjeta img{
+  width: 100%;
+  height: 67%;
+  object-fit: cover;
+  display: block;
+}
+.tarjeta h3{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  text-align: center;
+  font-size: clamp(18px, 1.25vw, 22px);
+  font-weight: 700;
+  color:#1d2b3a;
+}
+a{
+  color: inherit;
+  text-decoration: none;
+}
+footer{
+  width:100%;
+  position:fixed;
+  right:0;
+  bottom:0;
+  left:0;
+  z-index:10;
+  min-height:70px;
+  height:auto;
+  padding:10px 20px;
+	background:linear-gradient(135deg,rgba(39,88,120,0.8) 0%,rgba(103,171,182,0.7) 57%,rgba(133,196,201,0.76) 28%,rgba(162, 211, 203, 0.8) 100%);
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:white;
+}
+.footer-container{
+  text-align: center;
+}
+.F1,.F2{
+  width: 100%;
+}
+footer p{
+  margin: 0;
+  line-height: 1.65;
+  font-size: 15.5px;
+}
+.titulo h1,.eslogan h2,.tarjeta-grande h1,.tarjeta h3 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+@media (max-width: 900px){
+header{
+  gap: 16px;
+}
+.titulo{
+  min-height: 100px;
+}
+.logo img{
+  width: 100px;
+  height: 100px;
+}
+.eslogan {
+  width: 170px;
+}
+main{
+  flex-direction: column;
+}
+.contenido-principal,.contenido-secundario{
+  width: 100%;
+}
+.tarjeta-grande{
+  height: 540px;
+}
+.tarjeta{
+  height: 180px;
+}
+}
+@media (max-width: 600px){
+header{
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.titulo{
+  min-height: 90px;
+}
+.titulo h1{
+  font-size: 26px;
+}
+.logo img{
+  width: 88px;
+  height: 88px;
+}
+.eslogan{
+  width: 150px;
+  min-height: 70px;
+}
+.eslogan h2{
+  font-size: 16px;
+}
+.tarjeta-grande{
+  height: 440px;
+}
+.tarjeta{
+  height: 170px;
+}
+.tarjeta-grande h1,.tarjeta h3{
+  font-size: 18px;
+}
+body{
+  padding-bottom:220px;
+}
+footer{
+  min-height:120px;
+  padding:9px 12px;
+  font-size:12px;
+}
+}
